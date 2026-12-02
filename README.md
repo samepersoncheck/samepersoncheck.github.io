@@ -2,7 +2,7 @@
 
 Upload a face photo, pick a target person, and a fine-tuned ResNet50 estimates how likely it is that the photo shows that person.
 
-**Live demo:** https://YOUR-USERNAME.github.io/same-person-detector/
+**Live demo:** https://samepersoncheck.github.io
 
 The model runs in the visitor's browser with [ONNX Runtime Web](https://onnxruntime.ai/docs/tutorials/web/), so the site is fully static (no server or GPU, and it never sleeps), and uploaded photos never leave the visitor's device.
 

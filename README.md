@@ -12,12 +12,6 @@ The model runs in the visitor's browser with [ONNX Runtime Web](https://onnxrunt
 2. **Export:** the last notebook cell (`export_for_web.py`) converts each checkpoint to ONNX, quantizes it to int8 (about 4x smaller), and re-checks recall and false-positive rate on the test split so the website shows the deployed model's real numbers.
 3. **Website:** `index.html` reads `models/models.json`, loads the selected model, applies the same preprocessing as training (224×224 resize, ImageNet normalization), and runs inference in WebAssembly.
 
-## Results
-
-| Target | Test recall | False-positive rate |
-|---|---|---|
-| _fill in from the export cell's output_ | | |
-
 ## Repo layout
 
 ```
